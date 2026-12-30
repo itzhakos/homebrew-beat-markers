@@ -1,6 +1,6 @@
 cask "beat-markers" do
-  version "0.0.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "1.1.0"
+  sha256 "c8ff06c9a08a5a5db8888108f94e74e1324a9a6a7413911a50a9e488bde10960"
 
   url "https://github.com/itzhakos/premiere-beat-markers/releases/download/v#{version}/BeatMarkers-#{version}.zip"
   name "Beat Markers"
